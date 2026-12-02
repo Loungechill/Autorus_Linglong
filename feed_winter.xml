@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-11-30T05:20:00+03:00">
+<yml_catalog date="2026-12-02T05:20:00+03:00">
 <shop>
 <url>https://www.autorus.ru</url>
 <name>АВТОРУСЬ</name>
@@ -18,7 +18,7 @@
 <offer id="221033407LINGLONG" available="true">
 <name>Шина R16C 185/75 LING LONG GREEN-Max Winter Grip VAN 2 104/102R шип 221033407</name>
 <url>https://www.autorus.ru/product/00-03757230?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142604</url>
-<price>8792</price>
+<price>8325</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
@@ -46,7 +46,7 @@
 <offer id="221003594LINGLONG" available="true">
 <name>Шина R16 205/55 LINGLONG GREEN-Max Winter Grip 94T XL шип 221003594</name>
 <url>https://www.autorus.ru/product/00-02089949?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=884591</url>
-<price>7194</price>
+<price>7121</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
@@ -127,6 +127,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221030904LINGLONG" available="true">
+<name>Шина R14 185/65 LING LONG Nord Master 90T XL зима 221030904</name>
+<url>https://www.autorus.ru/product/00-02770168?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019600</url>
+<price>5121</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221030904</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/2c/ab/22/2cab2277-133f-47c0-97e2-5dd2edb79019.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221013424LINGLONG" available="true">
 <name>Шина R20 255/55 LING LONG GREEN-Max Winter Ice I-15 SUV 110T XL зима 221013424</name>
 <url>https://www.autorus.ru/product/00-02770089?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019578</url>
@@ -141,20 +155,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033165LINGLONG" available="true">
-<name>Шина R16 205/55 LING LONG Green-Max Winter Grip 2 94T XL шип 221033165</name>
-<url>https://www.autorus.ru/product/00-03757199?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142572</url>
-<price>7840</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221033165</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/df/51/3c/df513c41-42ca-4106-9f3f-26c4f5f6d913.png</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221033206LINGLONG" available="true">
 <name>Шина R20 265/50 LING LONG Green-Max Winter Grip 2 111T XL шип 221033206</name>
 <url>https://www.autorus.ru/product/00-03443965?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784776</url>
@@ -164,6 +164,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221033206</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/13/98/05/139805d9-b2f6-48d3-9a5f-65d874261aa4.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221033165LINGLONG" available="true">
+<name>Шина R16 205/55 LING LONG Green-Max Winter Grip 2 94T XL шип 221033165</name>
+<url>https://www.autorus.ru/product/00-03757199?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142572</url>
+<price>7840</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033165</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/df/51/3c/df513c41-42ca-4106-9f3f-26c4f5f6d913.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -197,20 +211,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221013402LINGLONG" available="true">
-<name>Шина R15 205/70 LING LONG GREEN-Max Winter Ice I-15 SUV 96T зима 221013402</name>
-<url>https://www.autorus.ru/product/00-02275614?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=923229</url>
-<price>6951</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221013402</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/23/0a/33/230a3306-345b-4faa-93cb-60cd1b065645.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221007979LINGLONG" available="true">
 <name>Шина R15 195/65 LING LONG GREEN-Max Winter Ice I-15 95T XL зима 221007979</name>
 <url>https://www.autorus.ru/product/00-01579294?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=885678</url>
@@ -220,6 +220,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221007979</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/f5/6a/ef/f56aef18-2320-47b7-976c-bd066a4de6dd.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221013402LINGLONG" available="true">
+<name>Шина R15 205/70 LING LONG GREEN-Max Winter Ice I-15 SUV 96T зима 221013402</name>
+<url>https://www.autorus.ru/product/00-02275614?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=923229</url>
+<price>6951</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221013402</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/23/0a/33/230a3306-345b-4faa-93cb-60cd1b065645.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -253,6 +267,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221004033LINGLONG" available="true">
+<name>Шина R13 175/70 LING LONG GREEN-Max Winter HP 82T зима 221004033</name>
+<url>https://www.autorus.ru/product/00-02155329?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=895339</url>
+<price>4468</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221004033</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/06/42/43/0642437b-0817-4d90-bba1-f1dc3ab02522.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221036190LINGLONG" available="true">
 <name>Шина R15 205/70 LING LONG Green-Max Winter Grip 2 100T XL шип 221036190</name>
 <url>https://www.autorus.ru/product/00-04218845?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774231</url>
@@ -262,20 +290,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221036190</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/94/4d/9c/944d9c1b-bb2e-4823-9569-6fccc68d6230.png</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221033203LINGLONG" available="true">
-<name>Шина R20 255/50 LING LONG Green-Max Winter Grip 2 109T XL шип 221033203</name>
-<url>https://www.autorus.ru/product/00-03443951?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784773</url>
-<price>14294</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221033203</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/59/34/f4/5934f474-124c-438d-947c-20149d31fa7d.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -337,6 +351,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221033203LINGLONG" available="true">
+<name>Шина R20 255/50 LING LONG Green-Max Winter Grip 2 109T XL шип 221033203</name>
+<url>https://www.autorus.ru/product/00-03443951?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784773</url>
+<price>14294</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033203</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/59/34/f4/5934f474-124c-438d-947c-20149d31fa7d.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221013472LINGLONG" available="true">
 <name>Шина R20 245/50 LING LONG GREEN-Max Winter Ice I-15 SUV 102T зима 221013472</name>
 <url>https://www.autorus.ru/product/00-02546863?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=972186</url>
@@ -346,20 +374,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013472</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/46/01/89/460189b3-4a58-42d8-881c-77d2d3d9999d.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221033171LINGLONG" available="true">
-<name>Шина R16 215/60 LING LONG Green-Max Winter Grip 2 95T шип 221033171</name>
-<url>https://www.autorus.ru/product/00-03443893?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784761</url>
-<price>9040</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221033171</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/93/07/fd/9307fd0c-b938-4718-84c8-6613274bc7b8.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -388,6 +402,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013474</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/83/b8/30/83b830e0-505c-4fdf-b399-69b0dd33a66a.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221033171LINGLONG" available="true">
+<name>Шина R16 215/60 LING LONG Green-Max Winter Grip 2 95T шип 221033171</name>
+<url>https://www.autorus.ru/product/00-03443893?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784761</url>
+<price>9040</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033171</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/93/07/fd/9307fd0c-b938-4718-84c8-6613274bc7b8.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -463,6 +491,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221007986LINGLONG" available="true">
+<name>Шина R16 245/70 LING LONG GREEN-Max Winter Ice I-15 SUV 107H зима 221007986</name>
+<url>https://www.autorus.ru/product/00-01569229?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=966117</url>
+<price>10371</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221007986</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/3c/7d/f7/3c7df7e8-8ea4-4c8f-9a6d-a78cc0070fd2.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221007987LINGLONG" available="true">
 <name>Шина R20 255/50 LING LONG GREEN-Max Winter Ice I-15 SUV 109H XL зима 221007987</name>
 <url>https://www.autorus.ru/product/00-01580753?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=973791</url>
@@ -486,48 +528,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013408</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/36/f0/10/36f010a7-ae7e-4187-9c85-c18342d1ae96.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221007986LINGLONG" available="true">
-<name>Шина R16 245/70 LING LONG GREEN-Max Winter Ice I-15 SUV 107H зима 221007986</name>
-<url>https://www.autorus.ru/product/00-01569229?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=966117</url>
-<price>10371</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221007986</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/3c/7d/f7/3c7df7e8-8ea4-4c8f-9a6d-a78cc0070fd2.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221013475LINGLONG" available="true">
-<name>Шина R20 285/45 LING LONG GREEN-Max Winter Ice I-15 SUV 108T зима 221013475</name>
-<url>https://www.autorus.ru/product/00-02573351?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=979042</url>
-<price>13704</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221013475</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/d6/c7/6d/d6c76d40-6ce8-4f84-8275-486e7e6381ae.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221036195LINGLONG" available="true">
-<name>Шина R19 225/55 LING LONG Green-Max Winter Grip 2 103T XL шип 221036195</name>
-<url>https://www.autorus.ru/product/00-04218850?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774236</url>
-<price>12812</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221036195</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/b3/a6/18/b3a61844-8746-4de4-b0c5-5e9220d77e9d.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -561,29 +561,15 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221013467LINGLONG" available="true">
-<name>Шина R20 245/40 LING LONG GREEN-Max Winter Ice I-15 SUV 95T зима 221013467</name>
-<url>https://www.autorus.ru/product/00-02566832?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=979451</url>
-<price>10627</price>
+<offer id="221013475LINGLONG" available="true">
+<name>Шина R20 285/45 LING LONG GREEN-Max Winter Ice I-15 SUV 108T зима 221013475</name>
+<url>https://www.autorus.ru/product/00-02573351?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=979042</url>
+<price>13704</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221013467</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/f3/5c/36/f35c36a3-9710-4829-bdc9-03372f9212bd.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221007984LINGLONG" available="true">
-<name>Шина R18 285/60 LING LONG GREEN-Max Winter Ice I-15 SUV 116T зима 221007984</name>
-<url>https://www.autorus.ru/product/00-01567568?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=973789</url>
-<price>14054</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221007984</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/20/ba/a9/20baa966-ec12-4470-8542-5916ce92499b.jpeg</picture>
+<vendorCode>221013475</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/d6/c7/6d/d6c76d40-6ce8-4f84-8275-486e7e6381ae.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -603,15 +589,29 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221003601LINGLONG" available="true">
-<name>Шина R18 255/55 LING LONG Green-Max Winter Grip SUV 109T XL шип 221003601</name>
-<url>https://www.autorus.ru/product/00-02770076?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019636</url>
-<price>11474</price>
+<offer id="221036195LINGLONG" available="true">
+<name>Шина R19 225/55 LING LONG Green-Max Winter Grip 2 103T XL шип 221036195</name>
+<url>https://www.autorus.ru/product/00-04218850?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774236</url>
+<price>12812</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221003601</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/22/7f/d6/227fd601-de33-4cfc-b04a-105cc2d8de79.jpeg</picture>
+<vendorCode>221036195</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/b3/a6/18/b3a61844-8746-4de4-b0c5-5e9220d77e9d.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221007984LINGLONG" available="true">
+<name>Шина R18 285/60 LING LONG GREEN-Max Winter Ice I-15 SUV 116T зима 221007984</name>
+<url>https://www.autorus.ru/product/00-01567568?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=973789</url>
+<price>14054</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221007984</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/20/ba/a9/20baa966-ec12-4470-8542-5916ce92499b.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -626,6 +626,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013425</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/e3/a7/fc/e3a7fc10-09fa-4588-9bd8-9417dbfbad75.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221013454LINGLONG" available="true">
+<name>Шина R15 235/75 LING LONG GREEN-Max Winter Ice I-15 SUV 105T зима 221013454</name>
+<url>https://www.autorus.ru/product/00-02695856?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019551</url>
+<price>9398</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221013454</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/25/ab/4b/25ab4b4a-e5ce-42b1-9981-72f6b936958c.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -668,20 +682,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013421</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/2f/69/1b/2f691bb1-e354-400c-b75a-17b63b062ffe.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221013454LINGLONG" available="true">
-<name>Шина R15 235/75 LING LONG GREEN-Max Winter Ice I-15 SUV 105T зима 221013454</name>
-<url>https://www.autorus.ru/product/00-02695856?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019551</url>
-<price>9398</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221013454</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/25/ab/4b/25ab4b4a-e5ce-42b1-9981-72f6b936958c.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -743,15 +743,29 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221013394LINGLONG" available="true">
-<name>Шина R19 255/45 LING LONG GREEN-Max Winter Ice I-15 SUV 100T зима 221013394</name>
-<url>https://www.autorus.ru/product/00-02201538?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906312</url>
-<price>10819</price>
+<offer id="221003601LINGLONG" available="true">
+<name>Шина R18 255/55 LING LONG Green-Max Winter Grip SUV 109T XL шип 221003601</name>
+<url>https://www.autorus.ru/product/00-02770076?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019636</url>
+<price>11474</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221013394</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/ed/ec/a8/edeca813-c040-46b5-8843-90f7bb2a4b3a.jpeg</picture>
+<vendorCode>221003601</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/22/7f/d6/227fd601-de33-4cfc-b04a-105cc2d8de79.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221013467LINGLONG" available="true">
+<name>Шина R20 245/40 LING LONG GREEN-Max Winter Ice I-15 SUV 95T зима 221013467</name>
+<url>https://www.autorus.ru/product/00-02566832?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=979451</url>
+<price>10627</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221013467</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/f3/5c/36/f35c36a3-9710-4829-bdc9-03372f9212bd.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -771,43 +785,15 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033164LINGLONG" available="true">
-<name>Шина R17 205/50 LING LONG Green-Max Winter Grip 2 93T XL шип 221033164</name>
-<url>https://www.autorus.ru/product/00-03443888?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784760</url>
-<price>8139</price>
+<offer id="221035820LINGLONG" available="true">
+<name>Шина R22 275/50 LING LONG Nord Master 115S XL зима 221035820</name>
+<url>https://www.autorus.ru/product/00-04218839?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774225</url>
+<price>19682</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221033164</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/f6/e9/a5/f6e9a57c-b7f5-4baf-9b6a-f0ac82cd3be2.png</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221036193LINGLONG" available="true">
-<name>Шина R18 265/60 LING LONG Green-Max Winter Grip 2 114T XL шип 221036193</name>
-<url>https://www.autorus.ru/product/00-04218848?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774234</url>
-<price>13582</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221036193</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/5c/cc/dd/5cccdd40-75d2-43d4-bc8e-7224fc4d8f4d.png</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221007590LINGLONG" available="true">
-<name>Шина R17 235/65 LING LONG GREEN-Max Winter Ice I-15 SUV 108T XL зима 221007590</name>
-<url>https://www.autorus.ru/product/00-02201481?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906303</url>
-<price>8918</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221007590</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/56/a8/40/56a840a5-2334-48b3-bef3-99d0ef85541e.jpeg</picture>
+<vendorCode>221035820</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/cc/2b/68/cc2b6877-2558-4e95-8c6f-2221ca2709a3.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -855,6 +841,48 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221013394LINGLONG" available="true">
+<name>Шина R19 255/45 LING LONG GREEN-Max Winter Ice I-15 SUV 100T зима 221013394</name>
+<url>https://www.autorus.ru/product/00-02201538?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906312</url>
+<price>10819</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221013394</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/ed/ec/a8/edeca813-c040-46b5-8843-90f7bb2a4b3a.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221033164LINGLONG" available="true">
+<name>Шина R17 205/50 LING LONG Green-Max Winter Grip 2 93T XL шип 221033164</name>
+<url>https://www.autorus.ru/product/00-03443888?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784760</url>
+<price>8139</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033164</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/f6/e9/a5/f6e9a57c-b7f5-4baf-9b6a-f0ac82cd3be2.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221004365LINGLONG" available="true">
+<name>Шина R16C 225/75 LING LONG GREEN-Max Winter VAN 121/120R зима 221004365</name>
+<url>https://www.autorus.ru/product/00-02201477?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906300</url>
+<price>11645</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221004365</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/c8/bc/b3/c8bcb386-4418-46a2-a976-a5fece8abd27.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221004366LINGLONG" available="true">
 <name>Шина R16C 225/65 LING LONG GREEN-Max Winter VAN 112/110R зима 221004366</name>
 <url>https://www.autorus.ru/product/00-02201478?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906301</url>
@@ -878,20 +906,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013471</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/1b/ba/4a/1bba4a43-a5af-41af-bf1c-e0027bb2b404.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221013418LINGLONG" available="true">
-<name>Шина R16 215/65 LING LONG GREEN-Max Winter Ice I-15 SUV 98T зима 221013418</name>
-<url>https://www.autorus.ru/product/00-02695832?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019550</url>
-<price>6789</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221013418</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/1e/8b/14/1e8b14f9-e188-4323-a6c3-aea905edaddd.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -925,20 +939,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221035820LINGLONG" available="true">
-<name>Шина R22 275/50 LING LONG Nord Master 115S XL зима 221035820</name>
-<url>https://www.autorus.ru/product/00-04218839?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774225</url>
-<price>19682</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221035820</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/cc/2b/68/cc2b6877-2558-4e95-8c6f-2221ca2709a3.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221036200LINGLONG" available="true">
 <name>Шина R22 275/50 LING LONG Green-Max Winter Grip 2 115T XL шип 221036200</name>
 <url>https://www.autorus.ru/product/00-04218855?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774241</url>
@@ -948,20 +948,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221036200</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/5a/8f/80/5a8f80d4-66cb-4ee3-abee-d77c0dcb032c.png</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221013422LINGLONG" available="true">
-<name>Шина R18 265/60 LING LONG GREEN-Max Winter Ice I-15 SUV 110T зима 221013422</name>
-<url>https://www.autorus.ru/product/00-01563634?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906267</url>
-<price>11325</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221013422</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/ab/54/02/ab54029f-a479-4a68-beaf-b652f0758714.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -995,6 +981,34 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221007590LINGLONG" available="true">
+<name>Шина R17 235/65 LING LONG GREEN-Max Winter Ice I-15 SUV 108T XL зима 221007590</name>
+<url>https://www.autorus.ru/product/00-02201481?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906303</url>
+<price>8918</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221007590</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/56/a8/40/56a840a5-2334-48b3-bef3-99d0ef85541e.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221013418LINGLONG" available="true">
+<name>Шина R16 215/65 LING LONG GREEN-Max Winter Ice I-15 SUV 98T зима 221013418</name>
+<url>https://www.autorus.ru/product/00-02695832?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019550</url>
+<price>6789</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221013418</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/1e/8b/14/1e8b14f9-e188-4323-a6c3-aea905edaddd.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221036202LINGLONG" available="true">
 <name>Шина R21 275/45 LING LONG Green-Max Winter Grip 2 110T XL шип 221036202</name>
 <url>https://www.autorus.ru/product/00-04218857?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774243</url>
@@ -1004,6 +1018,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221036202</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/b9/cf/21/b9cf21a4-a78f-4c21-8c09-0a6a20daacf2.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221013422LINGLONG" available="true">
+<name>Шина R18 265/60 LING LONG GREEN-Max Winter Ice I-15 SUV 110T зима 221013422</name>
+<url>https://www.autorus.ru/product/00-01563634?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906267</url>
+<price>11325</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221013422</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/ab/54/02/ab54029f-a479-4a68-beaf-b652f0758714.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1051,6 +1079,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221003598LINGLONG" available="true">
+<name>Шина R16 215/55 LING LONG GREEN-Max Winter Grip 97T шип 221003598</name>
+<url>https://www.autorus.ru/product/00-02201463?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906381</url>
+<price>7844</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221003598</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/3b/51/79/3b51798a-425e-4127-aa4b-38aa7f7d2779.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221033201LINGLONG" available="true">
 <name>Шина R19 255/40 LING LONG Green-Max Winter Grip 2 100T XL шип 221033201</name>
 <url>https://www.autorus.ru/product/00-03443947?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784772</url>
@@ -1079,15 +1121,29 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221008052LINGLONG" available="true">
-<name>Шина R18 255/60 LING LONG GREEN-Max Winter Ice I-15 SUV 112H XL зима 221008052</name>
-<url>https://www.autorus.ru/product/00-01577217?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906270</url>
-<price>10870</price>
+<offer id="221036164LINGLONG" available="true">
+<name>Шина R14 175/70 LING LONG Green-Max Winter Grip 2 88T XL шип 221036164</name>
+<url>https://www.autorus.ru/product/00-04218844?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774230</url>
+<price>5800</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221008052</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/a5/1b/fe/a51bfe26-0753-49c3-84b1-048ec6271355.jpeg</picture>
+<vendorCode>221036164</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/bf/21/22/bf212266-6205-479a-a9b9-a5b27f763d7e.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221036193LINGLONG" available="true">
+<name>Шина R18 265/60 LING LONG Green-Max Winter Grip 2 114T XL шип 221036193</name>
+<url>https://www.autorus.ru/product/00-04218848?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774234</url>
+<price>13582</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221036193</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/5c/cc/dd/5cccdd40-75d2-43d4-bc8e-7224fc4d8f4d.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1177,15 +1233,15 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221036164LINGLONG" available="true">
-<name>Шина R14 175/70 LING LONG Green-Max Winter Grip 2 88T XL шип 221036164</name>
-<url>https://www.autorus.ru/product/00-04218844?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774230</url>
-<price>5800</price>
+<offer id="221008052LINGLONG" available="true">
+<name>Шина R18 255/60 LING LONG GREEN-Max Winter Ice I-15 SUV 112H XL зима 221008052</name>
+<url>https://www.autorus.ru/product/00-01577217?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906270</url>
+<price>10870</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221036164</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/bf/21/22/bf212266-6205-479a-a9b9-a5b27f763d7e.png</picture>
+<vendorCode>221008052</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/a5/1b/fe/a51bfe26-0753-49c3-84b1-048ec6271355.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1214,20 +1270,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013392</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/d0/00/eb/d000ebbe-0482-4003-868b-4734b5b66750.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221036207LINGLONG" available="true">
-<name>Шина R22 325/40 LING LONG Green-Max Winter Grip 2 114T шип 221036207</name>
-<url>https://www.autorus.ru/product/00-04218862?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774248</url>
-<price>24235</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221036207</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/2f/d2/8c/2fd28cae-c294-471d-93c0-0554fef06d8a.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1264,7 +1306,7 @@
 <offer id="221036204LINGLONG" available="true">
 <name>Шина R22 275/40 LING LONG Green-Max Winter Grip 2 107T XL шип 221036204</name>
 <url>https://www.autorus.ru/product/00-04218859?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774245</url>
-<price>18134</price>
+<price>18136</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
@@ -1317,20 +1359,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221007991LINGLONG" available="true">
-<name>Шина R17 205/50 LING LONG GREEN-Max Winter Ice I-15 93T XL зима 221007991</name>
-<url>https://www.autorus.ru/product/00-01542823?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906272</url>
-<price>6331</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221007991</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/82/13/cb/8213cbc7-3e4f-4a8f-8f40-e6fc6643d0c0.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221013473LINGLONG" available="true">
 <name>Шина R20 265/45 LING LONG GREEN-Max Winter Ice I-15 SUV 104T зима 221013473</name>
 <url>https://www.autorus.ru/product/00-02770092?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019581</url>
@@ -1359,15 +1387,29 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221036203LINGLONG" available="true">
-<name>Шина R22 285/45 LING LONG Green-Max Winter Grip 2 114T XL шип 221036203</name>
-<url>https://www.autorus.ru/product/00-04218858?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774244</url>
-<price>24995</price>
+<offer id="221036207LINGLONG" available="true">
+<name>Шина R22 325/40 LING LONG Green-Max Winter Grip 2 114T шип 221036207</name>
+<url>https://www.autorus.ru/product/00-04218862?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774248</url>
+<price>24235</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221036203</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/41/db/46/41db46ac-5299-4338-88e3-93333db220d0.png</picture>
+<vendorCode>221036207</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/2f/d2/8c/2fd28cae-c294-471d-93c0-0554fef06d8a.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221007991LINGLONG" available="true">
+<name>Шина R17 205/50 LING LONG GREEN-Max Winter Ice I-15 93T XL зима 221007991</name>
+<url>https://www.autorus.ru/product/00-01542823?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906272</url>
+<price>6331</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221007991</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/82/13/cb/8213cbc7-3e4f-4a8f-8f40-e6fc6643d0c0.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1401,20 +1443,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033204LINGLONG" available="true">
-<name>Шина R19 255/55 LING LONG Green-Max Winter Grip 2 111T XL шип 221033204</name>
-<url>https://www.autorus.ru/product/00-03443955?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784774</url>
-<price>14053</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221033204</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/5e/00/7c/5e007cea-1ae2-434f-8cc3-e523de3b27f1.png</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221013401LINGLONG" available="true">
 <name>Шина R20 275/45 LING LONG GREEN-Max Winter Ice I-15 SUV 110T XL зима 221013401</name>
 <url>https://www.autorus.ru/product/00-01571487?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=973790</url>
@@ -1424,6 +1452,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013401</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/0e/d5/46/0ed546a3-68eb-46f4-a439-ca8686334664.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221036203LINGLONG" available="true">
+<name>Шина R22 285/45 LING LONG Green-Max Winter Grip 2 114T XL шип 221036203</name>
+<url>https://www.autorus.ru/product/00-04218858?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3774244</url>
+<price>24995</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221036203</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/41/db/46/41db46ac-5299-4338-88e3-93333db220d0.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1471,20 +1513,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221013406LINGLONG" available="true">
-<name>Шина R17 235/55 LING LONG GREEN-Max Winter Ice I-15 SUV 99T зима 221013406</name>
-<url>https://www.autorus.ru/product/00-02770086?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019575</url>
-<price>8120</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221013406</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/0f/e0/1b/0fe01b40-8e8b-4525-9185-767bc1f22da3.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221013417LINGLONG" available="true">
 <name>Шина R15 215/75 LING LONG GREEN-Max Winter Ice I-15 SUV 100T зима 221013417</name>
 <url>https://www.autorus.ru/product/00-02201544?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906315</url>
@@ -1527,20 +1555,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221003598LINGLONG" available="true">
-<name>Шина R16 215/55 LING LONG GREEN-Max Winter Grip 97T шип 221003598</name>
-<url>https://www.autorus.ru/product/00-02201463?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906381</url>
-<price>7122</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221003598</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/3b/51/79/3b51798a-425e-4127-aa4b-38aa7f7d2779.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221033178LINGLONG" available="true">
 <name>Шина R17 225/45 LING LONG Green-Max Winter Grip 2 94T XL шип 221033178</name>
 <url>https://www.autorus.ru/product/00-03757209?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142582</url>
@@ -1569,6 +1583,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221033204LINGLONG" available="true">
+<name>Шина R19 255/55 LING LONG Green-Max Winter Grip 2 111T XL шип 221033204</name>
+<url>https://www.autorus.ru/product/00-03443955?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784774</url>
+<price>14053</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033204</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/5e/00/7c/5e007cea-1ae2-434f-8cc3-e523de3b27f1.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221012587LINGLONG" available="true">
 <name>Шина R19 255/35 LingLong GREEN-Max Winter UHP 96V XL зима 221012587</name>
 <url>https://www.autorus.ru/product/00-01574066?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=826769</url>
@@ -1583,15 +1611,15 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033419LINGLONG" available="true">
-<name>Шина R15C 225/70 LING LONG GREEN-Max Winter Grip VAN 2 112/110R шип 221033419</name>
-<url>https://www.autorus.ru/product/00-03443984?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784780</url>
-<price>10022</price>
+<offer id="221013406LINGLONG" available="true">
+<name>Шина R17 235/55 LING LONG GREEN-Max Winter Ice I-15 SUV 99T зима 221013406</name>
+<url>https://www.autorus.ru/product/00-02770086?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019575</url>
+<price>8120</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221033419</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/5a/a0/e6/5aa0e6a5-e9c1-4f6d-94e9-58279e1c68e3.jpeg</picture>
+<vendorCode>221013406</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/0f/e0/1b/0fe01b40-8e8b-4525-9185-767bc1f22da3.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1681,15 +1709,15 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033414LINGLONG" available="true">
-<name>Шина R17C 215/60 LING LONG GREEN-Max Winter Grip VAN 2 109/107R шип 221033414</name>
-<url>https://www.autorus.ru/product/00-03757236?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142610</url>
-<price>10754</price>
+<offer id="221033182LINGLONG" available="true">
+<name>Шина R17 225/55 LING LONG Green-Max Winter Grip 2 97T шип 221033182</name>
+<url>https://www.autorus.ru/product/00-03757213?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142586</url>
+<price>9649</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221033414</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/87/02/61/87026146-1141-4894-91c9-54a7b279ea8c.jpeg</picture>
+<vendorCode>221033182</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/f6/28/0e/f6280eff-a726-4857-853f-de51af11fc24.png</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1765,34 +1793,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221013460LINGLONG" available="true">
-<name>Шина R18 245/40 LingLong GREEN-Max Winter Ice I-15 SUV 93T зима 221013460</name>
-<url>https://www.autorus.ru/product/00-01541789?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=826757</url>
-<price>8242</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221013460</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/fd/3d/cd/fd3dcd76-6c1e-42a7-85c6-0f6e4da6caef.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221007992LINGLONG" available="true">
-<name>Шина R17 225/50 LING LONG GREEN-Max Winter Ice I-15 98T XL зима 221007992</name>
-<url>https://www.autorus.ru/product/00-01541788?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=973799</url>
-<price>6829</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221007992</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/70/da/67/70da6732-4afb-4738-8e63-6e9f3aa7ace1.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221013399LINGLONG" available="true">
 <name>Шина R17 275/65 LING LONG GREEN-Max Winter Ice I-15 SUV 115T зима 221013399</name>
 <url>https://www.autorus.ru/product/00-02695814?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019546</url>
@@ -1802,6 +1802,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221013399</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/0e/6d/9b/0e6d9b94-58a9-4095-ab67-a556f22520ac.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221003602LINGLONG" available="true">
+<name>Шина R18 225/55 LING LONG Green-Max Winter Grip SUV 98T шип 221003602</name>
+<url>https://www.autorus.ru/product/00-02770002?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019630</url>
+<price>10986</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221003602</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/78/ad/97/78ad9785-1b86-4737-bc45-c831bf8f0004.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1849,29 +1863,29 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221003602LINGLONG" available="true">
-<name>Шина R18 225/55 LING LONG Green-Max Winter Grip SUV 98T шип 221003602</name>
-<url>https://www.autorus.ru/product/00-02770002?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019630</url>
-<price>10986</price>
+<offer id="221033414LINGLONG" available="true">
+<name>Шина R17C 215/60 LING LONG GREEN-Max Winter Grip VAN 2 109/107R шип 221033414</name>
+<url>https://www.autorus.ru/product/00-03757236?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142610</url>
+<price>10754</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221003602</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/78/ad/97/78ad9785-1b86-4737-bc45-c831bf8f0004.jpeg</picture>
+<vendorCode>221033414</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/87/02/61/87026146-1141-4894-91c9-54a7b279ea8c.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221006874LINGLONG" available="true">
-<name>Шина R16 205/55 LingLong GREEN-Max Winter Ice I-15 94T XL зима 221006874</name>
-<url>https://www.autorus.ru/product/00-01581852?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=827077</url>
-<price>5500</price>
+<offer id="221004034LINGLONG" available="true">
+<name>Шина R14 175/70 LING LONG GREEN-Max Winter HP 84T зима 221004034</name>
+<url>https://www.autorus.ru/product/00-02089396?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=884422</url>
+<price>4558</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221006874</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/d0/6a/c2/d06ac27a-1a73-4f72-86b1-bb504b6113ae.jpeg</picture>
+<vendorCode>221004034</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/df/0b/32/df0b325c-3c26-405c-947e-b1f9b18e8d56.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1919,15 +1933,29 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033182LINGLONG" available="true">
-<name>Шина R17 225/55 LING LONG Green-Max Winter Grip 2 97T шип 221033182</name>
-<url>https://www.autorus.ru/product/00-03757213?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142586</url>
-<price>9649</price>
+<offer id="221006874LINGLONG" available="true">
+<name>Шина R16 205/55 LingLong GREEN-Max Winter Ice I-15 94T XL зима 221006874</name>
+<url>https://www.autorus.ru/product/00-01581852?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=827077</url>
+<price>5500</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221033182</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/f6/28/0e/f6280eff-a726-4857-853f-de51af11fc24.png</picture>
+<vendorCode>221006874</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/d0/6a/c2/d06ac27a-1a73-4f72-86b1-bb504b6113ae.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221033419LINGLONG" available="true">
+<name>Шина R15C 225/70 LING LONG GREEN-Max Winter Grip VAN 2 112/110R шип 221033419</name>
+<url>https://www.autorus.ru/product/00-03443984?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784780</url>
+<price>10022</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033419</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/5a/a0/e6/5aa0e6a5-e9c1-4f6d-94e9-58279e1c68e3.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -1961,6 +1989,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221003592LINGLONG" available="true">
+<name>Шина R14 185/70 LINGLONG GREEN-Max Winter Grip 92T XL шип 221003592</name>
+<url>https://www.autorus.ru/product/00-02201461?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906289</url>
+<price>5980</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221003592</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/0f/25/91/0f259112-487e-4381-b41e-6f6234334272.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221015568LINGLONG" available="true">
 <name>Шина R18 235/60 LING LONG GREEN-Max Winter UHP 107H XL зима 221015568</name>
 <url>https://www.autorus.ru/product/00-02770098?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019586</url>
@@ -1970,6 +2012,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221015568</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/c7/2a/5c/c72a5ccd-a953-4139-af9f-514afef45989.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221030916LINGLONG" available="true">
+<name>Шина R18 235/45 LING LONG Nord Master 98T XL зима 221030916</name>
+<url>https://www.autorus.ru/product/00-02770180?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019612</url>
+<price>7834</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221030916</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/43/9a/ca/439aca53-831e-4418-8b61-ab2b61338411.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -2017,6 +2073,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221013460LINGLONG" available="true">
+<name>Шина R18 245/40 LingLong GREEN-Max Winter Ice I-15 SUV 93T зима 221013460</name>
+<url>https://www.autorus.ru/product/00-01541789?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=826757</url>
+<price>8242</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221013460</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/fd/3d/cd/fd3dcd76-6c1e-42a7-85c6-0f6e4da6caef.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221004036LINGLONG" available="true">
 <name>Шина R14 165/65 LingLong GREEN-Max Winter HP 79T зима 221004036</name>
 <url>https://www.autorus.ru/product/00-01566393?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=826765</url>
@@ -2026,20 +2096,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221004036</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/83/b4/a8/83b4a8d5-7424-4291-88e1-135e5f8879d8.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221004034LINGLONG" available="true">
-<name>Шина R14 175/70 LING LONG GREEN-Max Winter HP 84T зима 221004034</name>
-<url>https://www.autorus.ru/product/00-02089396?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=884422</url>
-<price>4558</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221004034</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/df/0b/32/df0b325c-3c26-405c-947e-b1f9b18e8d56.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -2073,20 +2129,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221030916LINGLONG" available="true">
-<name>Шина R18 235/45 LING LONG Nord Master 98T XL зима 221030916</name>
-<url>https://www.autorus.ru/product/00-02770180?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019612</url>
-<price>7834</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221030916</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/43/9a/ca/439aca53-831e-4418-8b61-ab2b61338411.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221033192LINGLONG" available="true">
 <name>Шина R19 245/40 LING LONG Green-Max Winter Grip 2 98T XL шип 221033192</name>
 <url>https://www.autorus.ru/product/00-03443926?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784768</url>
@@ -2115,20 +2157,6 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033416LINGLONG" available="true">
-<name>Шина R15C 215/70 LING LONG GREEN-Max Winter Grip VAN 2 109/107R шип 221033416</name>
-<url>https://www.autorus.ru/product/00-03757238?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142612</url>
-<price>9165</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221033416</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/8f/a5/3e/8fa53ef5-42ea-40a7-87b8-02d24ab878d9.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
 <offer id="221007989LINGLONG" available="true">
 <name>Шина R17 225/45 LingLong GREEN-Max Winter Ice I-15 SUV 94T XL зима 221007989</name>
 <url>https://www.autorus.ru/product/00-01539953?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=691559</url>
@@ -2138,6 +2166,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221007989</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/63/24/cb/6324cba5-c3c0-4b94-9f45-167dc5ec1415.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221003586LINGLONG" available="true">
+<name>Шина R15 185/65 LING LONG GREEN-Max Winter Grip 88T шип 221003586</name>
+<url>https://www.autorus.ru/product/00-02091257?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=885080</url>
+<price>5001</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221003586</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/60/55/e9/6055e9af-734f-4ea7-9739-a1c90670473f.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -2157,15 +2199,15 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221001170LINGLONG" available="true">
-<name>Шина R17 205/50 LING LONG GREEN-Max Winter UHP 93V XL зима 221001170</name>
-<url>https://www.autorus.ru/product/00-02201451?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906283</url>
-<price>6510</price>
+<offer id="221004038LINGLONG" available="true">
+<name>Шина R14 175/65 LING LONG GREEN-Max Winter HP 86H зима 221004038</name>
+<url>https://www.autorus.ru/product/00-02150371?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=895019</url>
+<price>4279</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221001170</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/d6/02/84/d60284e7-b86e-4b8d-8a79-5a02ef8e1f43.jpeg</picture>
+<vendorCode>221004038</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/8f/d4/a7/8fd4a780-7ae1-4d7d-aedd-288d123e87d6.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -2255,6 +2297,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221033417LINGLONG" available="true">
+<name>Шина R16C 215/75 LING LONG GREEN-Max Winter Grip VAN 2 116/114R шип 221033417</name>
+<url>https://www.autorus.ru/product/00-03443979?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784779</url>
+<price>9946</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033417</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/70/12/fe/7012fed7-f846-4f57-8da5-5ac395752a6e.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221033177LINGLONG" available="true">
 <name>Шина R18 225/40 LING LONG Green-Max Winter Grip 2 92T XL шип 221033177</name>
 <url>https://www.autorus.ru/product/00-03757208?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142581</url>
@@ -2264,6 +2320,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221033177</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/65/cf/04/65cf0430-17be-4e32-814a-6c7537fbbd7e.png</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221033415LINGLONG" available="true">
+<name>Шина R16C 215/65 LING LONG GREEN-Max Winter Grip VAN 2 109/107R шип 221033415</name>
+<url>https://www.autorus.ru/product/00-03757237?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142611</url>
+<price>9857</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221033415</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/4a/09/8a/4a098aa4-ecae-44d0-a9ad-1eeceabf1f44.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -2348,20 +2418,6 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221025622</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/ae/73/84/ae738412-6a48-4423-b67b-fd156a2c8c2b.jpeg</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221004038LINGLONG" available="true">
-<name>Шина R14 175/65 LING LONG GREEN-Max Winter HP 86H зима 221004038</name>
-<url>https://www.autorus.ru/product/00-02150371?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=895019</url>
-<price>4279</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221004038</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/8f/d4/a7/8fd4a780-7ae1-4d7d-aedd-288d123e87d6.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
@@ -2563,6 +2619,20 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
+<offer id="221030908LINGLONG" available="true">
+<name>Шина R17 215/55 LING LONG Nord Master 98T XL зима 221030908</name>
+<url>https://www.autorus.ru/product/00-02770172?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019604</url>
+<price>6497</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221030908</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/7c/04/03/7c040373-8fe9-408a-9a99-06d44049f5b8.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
 <offer id="221030914LINGLONG" available="true">
 <name>Шина R18 225/45 LING LONG Nord Master 95T XL зима 221030914</name>
 <url>https://www.autorus.ru/product/00-02770178?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=1019610</url>
@@ -2619,29 +2689,15 @@
 </delivery-options>
 <pickup>true</pickup>
 </offer>
-<offer id="221033172LINGLONG" available="true">
-<name>Шина R17 215/60 LING LONG Green-Max Winter Grip 2 100T XL шип 221033172</name>
-<url>https://www.autorus.ru/product/00-03443898?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=2784762</url>
-<price>8995</price>
+<offer id="221033416LINGLONG" available="true">
+<name>Шина R15C 215/70 LING LONG GREEN-Max Winter Grip VAN 2 109/107R шип 221033416</name>
+<url>https://www.autorus.ru/product/00-03757238?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142612</url>
+<price>9165</price>
 <categoryId>105</categoryId>
 <currencyId>RUR</currencyId>
 <vendor>LINGLONG</vendor>
-<vendorCode>221033172</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/91/5a/ac/915aac30-3540-45b1-bc5f-d530b1a02b70.png</picture>
-<delivery-options>
-<option cost="299" days="0" />
-</delivery-options>
-<pickup>true</pickup>
-</offer>
-<offer id="221033199LINGLONG" available="true">
-<name>Шина R19 255/35 LING LONG Green-Max Winter Grip 2 96T XL шип 221033199</name>
-<url>https://www.autorus.ru/product/00-03757221?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=3142595</url>
-<price>12810</price>
-<categoryId>105</categoryId>
-<currencyId>RUR</currencyId>
-<vendor>LINGLONG</vendor>
-<vendorCode>221033199</vendorCode>
-<picture>https://image-optimizer.autorus.ru/photos/b/85/d0/69/85d06981-02c0-4168-9439-b5bc8d4d2a36.png</picture>
+<vendorCode>221033416</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/8f/a5/3e/8fa53ef5-42ea-40a7-87b8-02d24ab878d9.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
