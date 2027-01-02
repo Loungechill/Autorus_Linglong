@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2027-01-01T05:20:00+03:00">
+<yml_catalog date="2027-01-02T05:20:00+03:00">
 <shop>
 <url>https://www.autorus.ru</url>
 <name>АВТОРУСЬ</name>
@@ -1718,6 +1718,20 @@
 <vendor>LINGLONG</vendor>
 <vendorCode>221007991</vendorCode>
 <picture>https://image-optimizer.autorus.ru/photos/b/82/13/cb/8213cbc7-3e4f-4a8f-8f40-e6fc6643d0c0.jpeg</picture>
+<delivery-options>
+<option cost="299" days="0" />
+</delivery-options>
+<pickup>true</pickup>
+</offer>
+<offer id="221001771LINGLONG" available="true">
+<name>Шина R17 225/45 LING LONG GREEN-Max Winter UHP 94V XL зима 221001771</name>
+<url>https://www.autorus.ru/product/00-02201454?utm_source=LINGLONG&amp;utm_campaign=manufacturer&amp;utm_medium=referral&amp;utm_content=LINGLONG_shiny&amp;utm_term=906286</url>
+<price>5932</price>
+<categoryId>105</categoryId>
+<currencyId>RUR</currencyId>
+<vendor>LINGLONG</vendor>
+<vendorCode>221001771</vendorCode>
+<picture>https://image-optimizer.autorus.ru/photos/b/c6/d0/a6/c6d0a620-7bfe-423b-8e22-e89341274a60.jpeg</picture>
 <delivery-options>
 <option cost="299" days="0" />
 </delivery-options>
